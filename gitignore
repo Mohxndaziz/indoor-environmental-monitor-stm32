@@ -1,0 +1,14 @@
+# Proteus workspace files (window layout, machine-specific)
+*.workspace
+
+# Build output
+*.elf
+*.hex
+*.o
+*.map
+Debug/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
