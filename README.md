@@ -156,4 +156,3 @@ Screenshots of these tests are in the project report in `docs/`.
 ## Acknowledgements
 
 The Proteus template, the LCD and ADC drivers and the compatibility header were provided by the course (COE 241L, American University of Sharjah). The application code in `main.c` is the work of the authors.
-# indoor-environmental-monitor-stm32
